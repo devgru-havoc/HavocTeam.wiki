@@ -1,11 +1,12 @@
 
 * Each steam ID can only be in one rank, and as many roles as desired
-* Each steam id has ot be double quoted so ""steamid"", and the entire list needs to be quoted **"**""steamid"",""steamid"",""steamid""**"**
+* Each steam id has to be double quoted so ""steamid"", and the entire list needs to be quoted **"**""steamid"",""steamid"",""steamid""**"**
 * has to have a ; at the end of a line
 
 
 `// Rank & Role: Ranks
-//Captain 
+//Captain
+
 FORCE FORCE ranks_colonel = "";
 
 //Lieutenant Commander
