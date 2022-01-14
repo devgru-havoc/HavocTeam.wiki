@@ -6,7 +6,8 @@
 
 // Rank & Role: Ranks 
 
-//Captain
+//Captain 
+
 FORCE FORCE ranks_colonel = "";
 
 //Lieutenant Commander
