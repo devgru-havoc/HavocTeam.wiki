@@ -4,14 +4,11 @@
 * has to have a ; at the end of a line
 
 
-// Rank & Role: Ranks 
+# Rank & Role: Ranks 
 
-//Captain 
+## Captain = ranks_colonel = "";
 
-FORCE FORCE ranks_colonel = "";
-
-//Lieutenant Commander
-FORCE FORCE ranks_major = """;
+## Lieutenant Commander = ranks_major = """;
 
 //Lieutenant
 FORCE FORCE ranks_captain = "";
