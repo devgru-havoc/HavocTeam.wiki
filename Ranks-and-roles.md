@@ -6,37 +6,28 @@
 
 # Rank & Role: Ranks 
 
-## Captain = ranks_colonel = "";
+Captain = ranks_colonel = "";
 
-## Lieutenant Commander = ranks_major = """;
+Lieutenant Commander = ranks_major = """;
 
-//Lieutenant
-FORCE FORCE ranks_captain = "";
+Lieutenant = ranks_captain = "";
 
-//Lieutenant, Junior Grade
-FORCE FORCE ranks_lieutenant = "";
+Lieutenant, Junior Grade = ranks_lieutenant = "";
 
-//Chief Petty Officer
-FORCE FORCE ranks_sergeant = "";
+Chief Petty Officer = ranks_sergeant = "";
 
-//Petty Officer
-FORCE FORCE ranks_corporal = "";
+Petty Officer = FORCE FORCE ranks_corporal = "";
 
-// Role & Role: Roles
-// gives access to simplex
-FORCE FORCE Roles_comm = ""; 
+# Role & Role: Roles
 
-// makes player  an engineer
-FORCE FORCE Roles_eng = ""; 
+Roles_comm = ""; // gives access to simplex
 
-// makes player a medic 
-FORCE FORCE Roles_medic = "";
+Roles_eng = ""; // makes player  an engineer
 
-//makes player a dr
-FORCE FORCE Roles_srmedic = ""; 
+Roles_medic = ""; // makes player a medic 
 
-//makes player a advance engineer 
-FORCE FORCE Roles_sreng = ""; 
+Roles_srmedic = "";  //makes player a dr
 
-//does nothing currently 
-FORCE FORCE Roles_srcomm = ""; `
+Roles_sreng = ""; //makes player a advance engineer 
+
+Roles_srcomm = ""; //does nothing currently 
