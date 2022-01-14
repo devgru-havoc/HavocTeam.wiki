@@ -4,40 +4,40 @@
 * has to have a ; at the end of a line
 
 
-`// Rank & Role: Ranks`
-`//Captain `
-`FORCE FORCE ranks_colonel = "";`
+`// Rank & Role: Ranks
+//Captain 
+FORCE FORCE ranks_colonel = "";
 
-`//Lieutenant Commander`
-`FORCE FORCE ranks_major = """;`
+//Lieutenant Commander
+FORCE FORCE ranks_major = """;
 
-`//Lieutenant`
-`FORCE FORCE ranks_captain = "";`
+//Lieutenant
+FORCE FORCE ranks_captain = "";
 
-`//Lieutenant, Junior Grade`
-`FORCE FORCE ranks_lieutenant = "";`
+//Lieutenant, Junior Grade
+FORCE FORCE ranks_lieutenant = "";
 
-`//Chief Petty Officer`
-`FORCE FORCE ranks_sergeant = "";`
+//Chief Petty Officer
+FORCE FORCE ranks_sergeant = "";
 
-`//Petty Officer`
-`FORCE FORCE ranks_corporal = "";`
+//Petty Officer
+FORCE FORCE ranks_corporal = "";
 
-`// Role & Role: Roles`
-`// gives access to simplex`
-`FORCE FORCE Roles_comm = ""; 
+// Role & Role: Roles
+// gives access to simplex
+FORCE FORCE Roles_comm = ""; 
 
-`// makes player  an engineer`
-`FORCE FORCE Roles_eng = ""; `
+// makes player  an engineer
+FORCE FORCE Roles_eng = ""; 
 
-`// makes player a medic `
-`FORCE FORCE Roles_medic = "";`
+// makes player a medic 
+FORCE FORCE Roles_medic = "";
 
-`//makes player a dr`
-`FORCE FORCE Roles_srmedic = ""; `
+//makes player a dr
+FORCE FORCE Roles_srmedic = ""; 
 
-`//makes player a advance engineer `
-`FORCE FORCE Roles_sreng = ""; `
+//makes player a advance engineer 
+FORCE FORCE Roles_sreng = ""; 
 
-`//does nothing currently `
-`FORCE FORCE Roles_srcomm = ""; `
+//does nothing currently 
+FORCE FORCE Roles_srcomm = ""; `
