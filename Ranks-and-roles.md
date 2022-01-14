@@ -4,9 +4,9 @@
 * has to have a ; at the end of a line
 
 
-`// Rank & Role: Ranks 
-//Captain
+// Rank & Role: Ranks 
 
+//Captain
 FORCE FORCE ranks_colonel = "";
 
 //Lieutenant Commander
